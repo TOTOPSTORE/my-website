@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>金鲲集团 · 无人机全产业链OEM/ODM合作</title>
+  <meta name="description" content="从电机到整机，核心技术自主化率超85%，月产能50万台。金鲲集团为全球无人机企业提供全链路OEM/ODM定制解决方案。" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --brand:     #0ea5e9;
+      --brand-dark:#0284c7;
+      --accent:    #f59e0b;
+      --bg:        #050d1a;
+      --bg2:       #0a1628;
+      --bg3:       #0f2040;
+      --text:      #f0f4f8;
+      --muted:     #94a3b8;
+      --border:    rgba(14,165,233,.2);
+      --radius:    12px;
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ─── UTILITIES ─── */
+    .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+    .tag {
+      display: inline-block;
+      background: rgba(14,165,233,.15);
+      border: 1px solid var(--border);
+      color: var(--brand);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      padding: 4px 12px;
+      border-radius: 100px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .section-title {
+      font-size: clamp(22px, 5vw, 32px);
+      font-weight: 900;
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+    .section-sub {
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 560px;
+      margin: 0 auto 40px;
+    }
+    .center { text-align: center; }
+    .btn-primary {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+      color: #fff;
+      font-size: 16px;
+      font-weight: 700;
+      padding: 14px 32px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: opacity .2s, transform .15s;
+      width: 100%;
+      max-width: 360px;
+    }
+    .btn-primary:hover { opacity: .9; transform: translateY(-1px); }
+    .btn-accent {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+    }
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 0;
+    }
+
+    /* ─── NAVBAR ─── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(5,13,26,.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-logo {
+      font-size: 18px;
+      font-weight: 900;
+      color: var(--brand);
+      letter-spacing: -.01em;
+    }
+    .nav-logo span { color: var(--text); }
+    .nav-cta {
+      background: var(--brand);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 18px;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    /* ─── HERO ─── */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 72px 20px 80px;
+      text-align: center;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 0%, rgba(14,165,233,.18) 0%, transparent 70%),
+        var(--bg);
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%230ea5e9' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      opacity: .6;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(14,165,233,.1);
+      border: 1px solid var(--border);
+      border-radius: 100px;
+      padding: 6px 16px;
+      font-size: 13px;
+      color: var(--brand);
+      margin-bottom: 24px;
+    }
+    .hero-badge .dot {
+      width: 8px; height: 8px;
+      background: #22c55e;
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%,100% { opacity:1; transform:scale(1); }
+      50% { opacity:.5; transform:scale(1.3); }
+    }
+    .hero h1 {
+      font-size: clamp(28px, 7vw, 52px);
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -.02em;
+      margin-bottom: 20px;
+    }
+    .hero h1 .highlight {
+      background: linear-gradient(135deg, var(--brand), #38bdf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-sub {
+      font-size: clamp(15px, 3.5vw, 18px);
+      color: var(--muted);
+      max-width: 580px;
+      margin: 0 auto 36px;
+    }
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px 32px;
+      margin: 36px 0 0;
+    }
+    .hero-stat { text-align: center; }
+    .hero-stat .num {
+      font-size: 28px;
+      font-weight: 900;
+      color: var(--brand);
+      line-height: 1;
+    }
+    .hero-stat .label {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* ─── PAIN POINTS ─── */
+    .pain {
+      padding: 64px 20px;
+      background: var(--bg2);
+    }
+    .pain-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 36px;
+    }
+    .pain-card {
+      background: rgba(239,68,68,.06);
+      border: 1px solid rgba(239,68,68,.2);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+    .pain-icon { font-size: 28px; margin-bottom: 12px; }
+    .pain-card h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; color: #fca5a5; }
+    .pain-card p { font-size: 14px; color: var(--muted); line-height: 1.6; }
+    .pain-solution {
+      margin-top: 32px;
+      background: rgba(14,165,233,.08);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .pain-solution .arrow { font-size: 24px; color: var(--brand); flex-shrink: 0; }
+    .pain-solution p { font-size: 15px; color: var(--text); }
+    .pain-solution strong { color: var(--brand); }
+
+    /* ─── CAPABILITIES ─── */
+    .caps {
+      padding: 64px 20px;
+      background: var(--bg);
+    }
+    .caps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 36px;
+    }
+    .cap-card {
+      background: var(--bg3);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      position: relative;
+      overflow: hidden;
+      transition: border-color .2s, transform .2s;
+    }
+    .cap-card:hover { border-color: var(--brand); transform: translateY(-2px); }
+    .cap-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--brand), #38bdf8);
+    }
+    .cap-num {
+      font-size: 36px;
+      font-weight: 900;
+      color: var(--brand);
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .cap-unit { font-size: 16px; font-weight: 500; color: var(--muted); }
+    .cap-label { font-size: 14px; color: var(--muted); margin-top: 8px; line-height: 1.5; }
+    .cap-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+
+    /* ─── CHAIN ─── */
+    .chain {
+      padding: 64px 20px;
+      background: var(--bg2);
+    }
+    .chain-list {
+      margin-top: 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+    .chain-item {
+      display: grid;
+      grid-template-columns: 80px 1fr;
+      gap: 20px;
+      align-items: start;
+      padding: 24px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .chain-item:last-child { border-bottom: none; }
+    .chain-step {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: rgba(14,165,233,.15);
+      border: 2px solid var(--brand);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+    }
+    .chain-content h3 { font-size: 17px; font-weight: 700; margin-bottom: 6px; }
+    .chain-content p { font-size: 14px; color: var(--muted); line-height: 1.6; }
+    .chain-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .chain-tag {
+      background: rgba(14,165,233,.1);
+      border: 1px solid var(--border);
+      color: var(--brand);
+      font-size: 12px;
+      padding: 3px 10px;
+      border-radius: 100px;
+    }
+
+    /* ─── PRODUCTS ─── */
+    .products {
+      padding: 64px 20px;
+      background: var(--bg);
+    }
+    .product-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 24px 0;
+    }
+    .tab-btn {
+      padding: 8px 16px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all .2s;
+    }
+    .tab-btn.active, .tab-btn:hover {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #fff;
+    }
+    .tab-content { display: none; }
+    .tab-content.active { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .product-card {
+      background: var(--bg3);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .product-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
+    .product-card .sub { font-size: 12px; color: var(--brand); margin-bottom: 10px; font-weight: 600; }
+    .spec-list { list-style: none; }
+    .spec-list li {
+      font-size: 13px;
+      color: var(--muted);
+      padding: 5px 0;
+      border-bottom: 1px solid rgba(255,255,255,.05);
+      display: flex;
+      justify-content: space-between;
+    }
+    .spec-list li:last-child { border-bottom: none; }
+    .spec-list li span { color: var(--text); font-weight: 500; }
+
+    /* ─── WHY ─── */
+    .why {
+      padding: 64px 20px;
+      background: var(--bg2);
+    }
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 36px;
+    }
+    .why-card {
+      background: var(--bg3);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      text-align: center;
+    }
+    .why-icon { font-size: 36px; margin-bottom: 14px; }
+    .why-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
+    .why-card p { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+    /* ─── PROCESS ─── */
+    .process {
+      padding: 64px 20px;
+      background: var(--bg);
+    }
+    .process-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 0;
+      margin-top: 36px;
+      position: relative;
+    }
+    .process-step {
+      text-align: center;
+      padding: 24px 16px;
+      position: relative;
+    }
+    .step-circle {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      font-weight: 900;
+      color: #fff;
+      margin: 0 auto 16px;
+      position: relative;
+      z-index: 1;
+    }
+    .process-step h3 { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+    .process-step p { font-size: 13px; color: var(--muted); line-height: 1.5; }
+    .process-arrow {
+      display: none;
+      position: absolute;
+      top: 40px;
+      right: -12px;
+      font-size: 20px;
+      color: var(--brand);
+      z-index: 2;
+    }
+    @media (min-width: 600px) {
+      .process-steps { grid-template-columns: repeat(3, 1fr); }
+      .process-arrow { display: block; }
+    }
+
+    /* ─── SOCIAL PROOF ─── */
+    .proof {
+      padding: 48px 20px;
+      background: linear-gradient(135deg, rgba(14,165,233,.1), rgba(14,165,233,.03));
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .proof-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+      text-align: center;
+    }
+    .proof-item .num {
+      font-size: 36px;
+      font-weight: 900;
+      color: var(--brand);
+      line-height: 1;
+    }
+    .proof-item .label { font-size: 13px; color: var(--muted); margin-top: 6px; }
+
+    /* ─── FORM ─── */
+    .form-section {
+      padding: 72px 20px;
+      background: var(--bg2);
+    }
+    .form-wrap {
+      max-width: 560px;
+      margin: 0 auto;
+    }
+    .form-card {
+      background: var(--bg3);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 28px;
+    }
+    .form-group { margin-bottom: 16px; }
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      background: rgba(255,255,255,.05);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 15px;
+      font-family: inherit;
+      color: var(--text);
+      outline: none;
+      transition: border-color .2s;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--brand);
+    }
+    .form-group select option { background: #0a1628; }
+    .form-group textarea { resize: vertical; min-height: 80px; }
+    .form-submit {
+      width: 100%;
+      background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+      color: #fff;
+      font-size: 17px;
+      font-weight: 900;
+      padding: 16px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+      margin-top: 8px;
+      transition: opacity .2s, transform .15s;
+      letter-spacing: .03em;
+    }
+    .form-submit:hover { opacity: .9; transform: translateY(-1px); }
+    .form-note {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 12px;
+    }
+    .form-note a { color: var(--brand); }
+    .success-msg {
+      display: none;
+      text-align: center;
+      padding: 32px;
+    }
+    .success-msg .icon { font-size: 48px; margin-bottom: 16px; }
+    .success-msg h3 { font-size: 20px; font-weight: 700; margin-bottom: 8px; }
+    .success-msg p { color: var(--muted); }
+
+    /* ─── FOOTER ─── */
+    footer {
+      padding: 28px 20px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      background: var(--bg);
+      border-top: 1px solid var(--border);
+    }
+
+    /* ─── FLOAT CTA ─── */
+    .float-cta {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 200;
+      width: calc(100% - 48px);
+      max-width: 420px;
+      background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+      color: #fff;
+      font-size: 16px;
+      font-weight: 900;
+      padding: 16px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+      text-align: center;
+      box-shadow: 0 8px 32px rgba(14,165,233,.4);
+      transition: opacity .2s, transform .15s;
+      display: none;
+    }
+    .float-cta:hover { opacity: .9; transform: translateX(-50%) translateY(-2px); }
+    .float-cta.visible { display: block; }
+
+    @media (max-width: 480px) {
+      .hero { padding: 56px 16px 64px; }
+      .hero h1 { font-size: 30px; }
+      .form-card { padding: 24px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-logo">金鲲<span>集团</span></div>
+  <a class="nav-cta" href="#form">立即咨询合作</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-badge">
+      <span class="dot"></span>
+      低空经济全产业链解决方案提供商
+    </div>
+    <h1>
+      无人机 <span class="highlight">全产业链</span><br/>
+      OEM / ODM 定制合作
+    </h1>
+    <p class="hero-sub">
+      从电机、飞控、复合材料到整机制造，核心技术自主化率超 85%，为全球无人机企业提供一站式定制解决方案。
+    </p>
+    <a href="#form" class="btn-primary">免费获取合作方案 →</a>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="num">85%<span style="font-size:18px">+</span></div>
+        <div class="label">核心技术自主化率</div>
+      </div>
+      <div class="hero-stat">
+        <div class="num">50<span style="font-size:18px">万台/月</span></div>
+        <div class="label">电机月产能</div>
+      </div>
+      <div class="hero-stat">
+        <div class="num">8</div>
+        <div class="label">全产业链子公司</div>
+      </div>
+      <div class="hero-stat">
+        <div class="num">20<span style="font-size:18px">+</span></div>
+        <div class="label">出口国家地区</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- PAIN POINTS -->
+<section class="pain">
+  <div class="container center">
+    <div class="tag">行业痛点</div>
+    <h2 class="section-title">传统无人机OEM合作的3大困局</h2>
+    <p class="section-sub">供应链分散、品控失控、成本居高不下——这些问题在拖累你的竞争力</p>
+    <div class="pain-grid">
+      <div class="pain-card">
+        <div class="pain-icon">🔗</div>
+        <h3>供应链受制于人</h3>
+        <p>飞控、电机、电池等核心部件依赖外购，单一供应商断货即导致停线，交期无法保障。</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">⚠️</div>
+        <h3>品质一致性差</h3>
+        <p>多供应商拼凑，工艺标准不统一，产品不良率难以控制，售后成本持续吞噬利润。</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">💸</div>
+        <h3>定制化能力缺失</h3>
+        <p>标准化产品适配性差，客户需求无法快速响应，在差异化竞争中逐渐失去主动权。</p>
+      </div>
+    </div>
+    <div class="pain-solution">
+      <div class="arrow">✦</div>
+      <p><strong>金鲲集团的答案：</strong>8大子公司协同布局，从核心零部件研发到整机制造全链条自主可控——一个合作伙伴，解决全部问题。</p>
+    </div>
+  </div>
+</section>
+
+<!-- CAPABILITIES -->
+<section class="caps">
+  <div class="container center">
+    <div class="tag">核心能力</div>
+    <h2 class="section-title">支撑你增长的硬实力</h2>
+    <p class="section-sub">数据不说谎，这是我们可以为你承诺的底气</p>
+    <div class="caps-grid">
+      <div class="cap-card">
+        <div class="cap-num">97<span class="cap-unit">%</span></div>
+        <h3>自研电机效率</h3>
+        <div class="cap-label">对比传统外购电机效率仅85%，能耗降低30%，寿命高达2000小时</div>
+      </div>
+      <div class="cap-card">
+        <div class="cap-num">0.1<span class="cap-unit">cm</span></div>
+        <h3>飞控定位精度</h3>
+        <div class="cap-label">自研飞控系统，融合GPS/北斗RTK，抗干扰能力提升200%</div>
+      </div>
+      <div class="cap-card">
+        <div class="cap-num">35<span class="cap-unit">%</span></div>
+        <h3>碳纤维减重</h3>
+        <div class="cap-label">碳纤维复合材料机架，寿命提升5倍，负载能力提升30%</div>
+      </div>
+      <div class="cap-card">
+        <div class="cap-num">98<span class="cap-unit">%</span></div>
+        <h3>零部件合格率</h3>
+        <div class="cap-label">MES全流程追溯系统，关键工序自动化率70%，产品不良率≤0.3%</div>
+      </div>
+      <div class="cap-card">
+        <div class="cap-num">±5<span class="cap-unit">μm</span></div>
+        <h3>精密制造精度</h3>
+        <div class="cap-label">进口高速精密冲床，铁芯尺寸超高重复定位精度，月产能百万件</div>
+      </div>
+      <div class="cap-card">
+        <div class="cap-num">36<span class="cap-unit">月</span></div>
+        <h3>超长质保服务</h3>
+        <div class="cap-label">7×24小时技术响应，ODM合作全流程配套，准时交付率超98%</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUPPLY CHAIN -->
+<section class="chain">
+  <div class="container">
+    <div class="center">
+      <div class="tag">全产业链布局</div>
+      <h2 class="section-title">从零部件到整机，全链条协同制造</h2>
+      <p class="section-sub">8家子公司深度协同，你只需要提需求，我们负责其余一切</p>
+    </div>
+    <div class="chain-list">
+      <div class="chain-item">
+        <div class="chain-step">⚡</div>
+        <div class="chain-content">
+          <h3>动力系统 · 金鲲智动</h3>
+          <p>高性能无刷电机及智能驱动系统，30,550㎡智能制造基地，月产能50万台，80余人研发团队，覆盖电机设计到算法开发全链条。</p>
+          <div class="chain-tags">
+            <span class="chain-tag">无刷电机</span>
+            <span class="chain-tag">电调系统</span>
+            <span class="chain-tag">智能电池管理</span>
+            <span class="chain-tag">ODM定制</span>
+          </div>
+        </div>
+      </div>
+      <div class="chain-item">
+        <div class="chain-step">🔩</div>
+        <div class="chain-content">
+          <h3>精密零部件 · 金鲲桉瑞五金</h3>
+          <p>专注无人机电机铁芯、机壳精密制造，±5μm超高定位精度，ISO 9001:2015认证，CPK值≥1.33，100%在线检测。</p>
+          <div class="chain-tags">
+            <span class="chain-tag">电机铁芯</span>
+            <span class="chain-tag">电机机壳</span>
+            <span class="chain-tag">伺服模组</span>
+            <span class="chain-tag">精密冲压</span>
+          </div>
+        </div>
+      </div>
+      <div class="chain-item">
+        <div class="chain-step">🪶</div>
+        <div class="chain-content">
+          <h3>复合材料 · 金鲲复材</h3>
+          <p>碳纤维复合材料研发制造，专业生产无人机螺旋桨、机体结构件，团队来自哈飞、翼龙等顶级航空背景，服务过大疆、亿航等头部企业。</p>
+          <div class="chain-tags">
+            <span class="chain-tag">碳纤维螺旋桨</span>
+            <span class="chain-tag">复合材料机体</span>
+            <span class="chain-tag">轻量化结构</span>
+            <span class="chain-tag">特种成型</span>
+          </div>
+        </div>
+      </div>
+      <div class="chain-item">
+        <div class="chain-step">✈️</div>
+        <div class="chain-content">
+          <h3>整机制造 · 金鲲光点</h3>
+          <p>垂直起降、固定翼无人机整机研发设计，总设计师拥有30年以上无人机设计飞行经验，20余项专利，行业内产量最高的量产模式。</p>
+          <div class="chain-tags">
+            <span class="chain-tag">VTOL固定翼</span>
+            <span class="chain-tag">多旋翼整机</span>
+            <span class="chain-tag">军工级飞控</span>
+            <span class="chain-tag">行业定制</span>
+          </div>
+        </div>
+      </div>
+      <div class="chain-item">
+        <div class="chain-step">🌾</div>
+        <div class="chain-content">
+          <h3>场景整机 · 金鲲润物 / 金鲲奥维</h3>
+          <p>农业植保整机（R30/R60系列）及大载重FPV无人机，已服务超100万亩农田，提供完整的行业解决方案及配套零部件。</p>
+          <div class="chain-tags">
+            <span class="chain-tag">农业植保无人机</span>
+            <span class="chain-tag">大载重FPV</span>
+            <span class="chain-tag">教育类无人机</span>
+            <span class="chain-tag">全套配件</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products">
+  <div class="container">
+    <div class="center">
+      <div class="tag">产品矩阵</div>
+      <h2 class="section-title">可供OEM / ODM的核心产品线</h2>
+      <p class="section-sub">以下均支持定制参数、贴牌生产及批量供货</p>
+    </div>
+    <div class="product-tabs">
+      <button class="tab-btn active" onclick="switchTab('agri')">农业植保整机</button>
+      <button class="tab-btn" onclick="switchTab('vtol')">工业级垂起/固定翼</button>
+      <button class="tab-btn" onclick="switchTab('motor')">无刷电机</button>
+      <button class="tab-btn" onclick="switchTab('material')">复合材料部件</button>
+    </div>
+
+    <div id="tab-agri" class="tab-content active">
+      <div class="product-card">
+        <div class="sub">金鲲润物 · 农业植保</div>
+        <h4>R30 植保无人机</h4>
+        <ul class="spec-list">
+          <li>机身材质 <span>航空铝合金</span></li>
+          <li>电池 <span>14S 22000mAh 快充</span></li>
+          <li>喷头 <span>前后双喷头，无需调头</span></li>
+          <li>飞行模式 <span>全自主/AB点/仿地飞行</span></li>
+          <li>防水等级 <span>IP67</span></li>
+          <li>设计亮点 <span>折叠便携，称重传感器</span></li>
+        </ul>
+      </div>
+      <div class="product-card">
+        <div class="sub">金鲲润物 · 农业植保</div>
+        <h4>R60 大型植保无人机</h4>
+        <ul class="spec-list">
+          <li>药箱容量 <span>大容量喷洒+70L播撒箱</span></li>
+          <li>喷头 <span>4离心喷头+2无刷水泵</span></li>
+          <li>导航 <span>双天线RTK，GPS高精度</span></li>
+          <li>防水等级 <span>IP67 全电子防水</span></li>
+          <li>雷达 <span>有源相控阵旋转雷达</span></li>
+          <li>应用 <span>农田/果树/树林/水产</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="tab-vtol" class="tab-content">
+      <div class="product-card">
+        <div class="sub">金鲲光点 · 工业级VTOL</div>
+        <h4>虎鲨 Tiger Shark 3.5m</h4>
+        <ul class="spec-list">
+          <li>翼展 <span>3.5m</span></li>
+          <li>载重 <span>5kg</span></li>
+          <li>航时 <span>≥150分钟</span></li>
+          <li>应用 <span>测绘/巡检/物流</span></li>
+        </ul>
+      </div>
+      <div class="product-card">
+        <div class="sub">金鲲光点 · 工业级VTOL</div>
+        <h4>巨鲨 Mega Shark 4.4m</h4>
+        <ul class="spec-list">
+          <li>翼展 <span>4.4m</span></li>
+          <li>载重 <span>≥20kg</span></li>
+          <li>航时 <span>480分钟（8小时）</span></li>
+          <li>应用 <span>大载重/长航时任务</span></li>
+        </ul>
+      </div>
+      <div class="product-card">
+        <div class="sub">金鲲光点 · 数据链</div>
+        <h4>行业级无人机DDL解决方案</h4>
+        <ul class="spec-list">
+          <li>直连距离 <span>≤150km</span></li>
+          <li>组网 <span>无距离限制（中继漫游）</span></li>
+          <li>抗干扰 <span>双频无敌抗干扰数据链</span></li>
+          <li>接口 <span>IP/RS232/TTL/Sbus</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="tab-motor" class="tab-content">
+      <div class="product-card">
+        <div class="sub">金鲲智动 · FPV无刷电机</div>
+        <h4>FPV竞速电机系列</h4>
+        <ul class="spec-list">
+          <li>型号覆盖 <span>2207 / 2810 / 3110 / 4720等</span></li>
+          <li>KV范围 <span>100KV ~ 1960KV</span></li>
+          <li>最大功率 <span>3606W</span></li>
+          <li>电机效率 <span>≥97%（自研磁路设计）</span></li>
+          <li>寿命 <span>2000小时</span></li>
+          <li>质保 <span>36个月</span></li>
+        </ul>
+      </div>
+      <div class="product-card">
+        <div class="sub">金鲲智动 · 工业电机</div>
+        <h4>工业/农业大型电机</h4>
+        <ul class="spec-list">
+          <li>型号覆盖 <span>H5 5010 / H8 8120 / H9 9620</span></li>
+          <li>KV范围 <span>100KV ~ 470KV</span></li>
+          <li>控制方式 <span>FOC+内置磁编码器</span></li>
+          <li>散热 <span>长时运行≤60℃</span></li>
+          <li>定制 <span>支持参数/接口/外形定制</span></li>
+          <li>MOQ <span>可议</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="tab-material" class="tab-content">
+      <div class="product-card">
+        <div class="sub">金鲲复材 · 螺旋桨</div>
+        <h4>碳纤维螺旋桨系列</h4>
+        <ul class="spec-list">
+          <li>尺寸覆盖 <span>7寸 ~ 15寸+工业级</span></li>
+          <li>材质 <span>碳纤维复合材料</span></li>
+          <li>重量对比 <span>较传统减重35%</span></li>
+          <li>强度 <span>寿命提升5倍</span></li>
+          <li>适用 <span>FPV/农业/工业多旋翼</span></li>
+          <li>定制 <span>支持桨型/涂装定制</span></li>
+        </ul>
+      </div>
+      <div class="product-card">
+        <div class="sub">金鲲复材 · 机体结构件</div>
+        <h4>复合材料机体/机架</h4>
+        <ul class="spec-list">
+          <li>产品 <span>直升机/多旋翼/复合翼机体</span></li>
+          <li>碳纤维占比 <span>机体结构60%~80%</span></li>
+          <li>工艺 <span>先进复合材料成型工艺</span></li>
+          <li>团队背景 <span>哈飞/翼龙/618所经验</span></li>
+          <li>合格率 <span>≥98%</span></li>
+          <li>定制 <span>支持图纸定制生产</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why">
+  <div class="container center">
+    <div class="tag">为什么选择金鲲</div>
+    <h2 class="section-title">选择我们，你得到的不只是产品</h2>
+    <p class="section-sub">我们是你在低空经济赛道长期增长的战略合作伙伴</p>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">🏭</div>
+        <h3>源头工厂直供</h3>
+        <p>8大子公司自产自销，无中间商差价，成本可控、品质可追溯</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🔬</div>
+        <h3>研发技术护城河</h3>
+        <p>100+研发工程师，8大研究院，每年15%营收投入研发，技术持续迭代</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">⚡</div>
+        <h3>快速响应定制</h3>
+        <p>产品准时交付率98%，7×24小时技术支持，从需求确认到样品最快14天</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🌏</div>
+        <h3>全球服务能力</h3>
+        <p>产品已出口20+国家，欧美/东南亚设有销售代表处，支持多语种服务</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF -->
+<section class="proof">
+  <div class="container">
+    <div class="proof-grid">
+      <div class="proof-item">
+        <div class="num">211<span style="font-size:20px">亩</span></div>
+        <div class="label">低空经济园区规模</div>
+      </div>
+      <div class="proof-item">
+        <div class="num">15.46<span style="font-size:20px">亿</span></div>
+        <div class="label">园区总投资</div>
+      </div>
+      <div class="proof-item">
+        <div class="num">120<span style="font-size:20px">+项</span></div>
+        <div class="label">知识产权</div>
+      </div>
+      <div class="proof-item">
+        <div class="num">100<span style="font-size:20px">万亩</span></div>
+        <div class="label">植保服务面积</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process">
+  <div class="container center">
+    <div class="tag">合作流程</div>
+    <h2 class="section-title">3步启动合作，最快2周出样</h2>
+    <p class="section-sub">简洁透明的合作流程，让你专注于自己的市场</p>
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="step-circle">1</div>
+        <h3>提交需求</h3>
+        <p>填写合作表单，说明产品类型、数量及定制需求</p>
+        <div class="process-arrow">→</div>
+      </div>
+      <div class="process-step">
+        <div class="step-circle">2</div>
+        <h3>方案评估</h3>
+        <p>技术团队48小时内响应，提供定制方案及报价</p>
+        <div class="process-arrow">→</div>
+      </div>
+      <div class="process-step">
+        <div class="step-circle">3</div>
+        <h3>打样量产</h3>
+        <p>确认方案后快速打样，通过验证后进入量产</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section class="form-section" id="form">
+  <div class="form-wrap">
+    <div class="center" style="margin-bottom:32px">
+      <div class="tag">立即开始合作</div>
+      <h2 class="section-title">获取专属OEM/ODM合作方案</h2>
+      <p class="section-sub">留下信息，专业顾问将在24小时内联系您</p>
+    </div>
+    <div class="form-card">
+      <div id="form-body">
+        <form onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label>您的姓名 *</label>
+            <input type="text" placeholder="请输入您的姓名" required />
+          </div>
+          <div class="form-group">
+            <label>公司名称 *</label>
+            <input type="text" placeholder="请输入公司名称" required />
+          </div>
+          <div class="form-group">
+            <label>联系电话 *</label>
+            <input type="tel" placeholder="请输入联系电话" required />
+          </div>
+          <div class="form-group">
+            <label>合作类型 *</label>
+            <select required>
+              <option value="">请选择合作需求</option>
+              <option>整机OEM/ODM定制</option>
+              <option>无刷电机批量采购</option>
+              <option>复合材料/螺旋桨供货</option>
+              <option>精密零部件采购</option>
+              <option>全产业链整体合作</option>
+              <option>其他需求</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>需求描述（可选）</label>
+            <textarea placeholder="简单描述您的产品需求、预计数量等..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">立即获取合作方案 →</button>
+        </form>
+        <p class="form-note">提交即代表同意 <a href="#">隐私政策</a>，信息仅用于商业合作联系</p>
+      </div>
+      <div class="success-msg" id="success-msg">
+        <div class="icon">✅</div>
+        <h3>提交成功！</h3>
+        <p>我们的合作顾问将在 <strong style="color:var(--brand)">24小时内</strong> 联系您，请保持手机畅通。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 金鲲集团 · 低空经济全产业链解决方案提供商</p>
+  <p style="margin-top:6px">总部：广东省东莞市清溪镇 · 低空经济园区 211.35亩</p>
+</footer>
+
+<!-- FLOAT CTA -->
+<button class="float-cta" id="float-cta" onclick="document.getElementById('form').scrollIntoView({behavior:'smooth'})">
+  免费获取OEM合作方案 →
+</button>
+
+<script>
+  // Tab switching
+  function switchTab(id) {
+    document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+    document.getElementById('tab-' + id).classList.add('active');
+    event.target.classList.add('active');
+  }
+
+  // Form submit
+  function handleSubmit(e) {
+    e.preventDefault();
+    document.getElementById('form-body').style.display = 'none';
+    document.getElementById('success-msg').style.display = 'block';
+  }
+
+  // Float CTA
+  const floatCta = document.getElementById('float-cta');
+  const formSection = document.getElementById('form');
+  const observer = new IntersectionObserver(entries => {
+    const heroVisible = entries[0].isIntersecting;
+    floatCta.classList.toggle('visible', !heroVisible);
+  }, { threshold: 0.1 });
+
+  const heroSection = document.querySelector('.hero');
+  observer.observe(heroSection);
+
+  // Also hide when form is visible
+  const formObserver = new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting) floatCta.classList.remove('visible');
+  }, { threshold: 0.3 });
+  formObserver.observe(formSection);
+
+  // Number counter animation
+  function animateCount(el, target, suffix) {
+    let start = 0;
+    const duration = 1500;
+    const step = timestamp => {
+      if (!start) start = timestamp;
+      const progress = Math.min((timestamp - start) / duration, 1);
+      const val = Math.floor(progress * target);
+      el.textContent = val + suffix;
+      if (progress < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+
+  const proofObserver = new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting) {
+      proofObserver.disconnect();
+    }
+  }, { threshold: 0.5 });
+  proofObserver.observe(document.querySelector('.proof'));
+</script>
+</body>
+</html>
